@@ -1,0 +1,159 @@
+/* Wrapper centers the card */
+.book-appointment-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background: #f0f8ff; 
+  box-sizing: border-box;
+}
+
+/* Main white card */
+.book-appointment-section {
+  width: 760px;
+  max-width: calc(100% - 40px);
+  background: #ffffff;
+  padding: 32px 40px;
+  border-radius: 8px;
+  box-shadow: 0 8px 26px rgba(4,110,122,0.12);
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 32px; /* increased spacing below title */
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #046e7a;
+}
+
+/* Doctor info box */
+.book-appointment-section .doctor-details {
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 2px 8px rgba(4,110,122,0.08);
+  padding: 16px 20px;
+  margin: 12px auto 26px auto;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.book-appointment-section .doctor-details p strong {
+  color: #046e7a;
+}
+
+/* Inputs, selects, textarea */
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+  border: 1px solid #d6d6d6;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 6px;
+  background: #fafafa;
+  transition: all 0.25s ease;
+  outline: none;
+  width: 100%; /* make all inputs full width inside form-group */
+}
+
+/* Focus effect */
+.appointment-form input:focus,
+.appointment-form select:focus,
+.appointment-form textarea:focus {
+  border-color: #046e7a;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(4,110,122,0.12);
+}
+
+/* Textarea */
+.appointment-form textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* Form rows with two-column layout and proper spacing */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px; /* increased gap for better spacing */
+  margin-bottom: 20px; /* space below each row */
+}
+
+/* Form groups inside rows */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* spacing between label and input */
+}
+
+/* Checkbox container - one line */
+.form-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.form-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #046e7a; /* teal checkbox */
+  cursor: pointer;
+}
+
+.form-check label {
+  font-size: 14px;
+  color: #046e7a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Submit button */
+.submit-btn {
+  display: inline-block;
+  width: 100%; /* full width button */
+  padding: 14px 0; /* vertical padding */
+  margin-top: 24px; /* spacing from last input */
+  border-radius: 6px;
+  background: linear-gradient(90deg, #046e7a 0%, #0097a7 100%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(4,110,122,0.25);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+/* Button hover */
+.submit-btn:hover {
+  background: linear-gradient(90deg, #0097a7 0%, #ffd700 100%);
+  transform: scale(1.05);
+}
+
+/* Success Video */
+.success-video-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f8ff;
+  text-align: center;
+}
+
+.success-video-wrapper video {
+  width: 300px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.success-video-wrapper p {
+  font-size: 18px;
+  color: #046e7a;
+  font-weight: 600;
+}

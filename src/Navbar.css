@@ -1,0 +1,207 @@
+/* Reset & Page Scroll */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; /* hide horizontal scroll */
+  overflow-y: auto;   /* enable vertical scroll */
+  scroll-behavior: smooth;
+  height: auto;
+}
+
+/* Dashboard fade-in effect */
+.dashboard-fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+/* Navbar Styling */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: #046e7a;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  padding: 15px 0;
+  list-style: none;
+  margin: 0;
+}
+
+.navbar li {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.navbar li:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+}
+
+/* Home Section */
+.home-section {
+  background: transparent;
+  color: #046e7a;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.home-section h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.home-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.home-section p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: 0 auto 15px auto;
+  line-height: 1.6;
+}
+
+.home-quote {
+  font-size: 22px;
+  font-style: italic;
+  margin-top: 25px;
+  color: #ffd700;
+}
+
+/* Auto-Scrolling Banner */
+.scroll-container {
+  width: 100%;
+  overflow: hidden;  /* hide scrollbar */
+  background: #e0f7fa;
+  padding: 20px 0;
+}
+
+.scroll-content {
+  display: flex;
+  min-width: max-content;
+  animation: scrollImages 20s linear infinite;
+}
+
+.scroll-content img {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+  margin-right: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.scroll-content img:hover {
+  transform: scale(1.05);
+}
+
+@keyframes scrollImages {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Services Section */
+.services-section {
+  background: #f0f8ff;
+  padding: 40px 20px;
+}
+
+/* Doctors Section */
+.doctors-section {
+  background: #fff;
+  padding: 40px 20px;
+}
+
+/* Contact Section */
+.contact-section {
+  background: #f9f9f9;
+  padding: 40px 20px;
+}
+
+/* About Section */
+.about-section {
+  background: #fff;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+.info-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.info-container h1 {
+  color: #2a6496;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.info-container h2 {
+  color: #555;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.info-container p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  text-align: justify;
+}
+
+.quote {
+  font-size: 20px;
+  font-style: italic;
+  color: #046e7a;
+  margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .scroll-content img {
+    width: 250px;
+    height: 150px;
+  }
+
+  .home-section h1 {
+    font-size: 28px;
+  }
+
+  .home-section h2 {
+    font-size: 20px;
+  }
+
+  .navbar ul {
+    gap: 15px;
+    padding: 10px 0;
+  }
+
+  .navbar li {
+    font-size: 14px;
+  }
+}

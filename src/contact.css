@@ -1,0 +1,48 @@
+.contact-container {
+  background-color: #046e7a; /* your background color */
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-center {
+  display: flex;
+  gap: 50px; /* space between appointment and contact */
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+}
+
+.contact-column {
+  color: white;
+  max-width: 400px;
+}
+
+.contact-btn {
+  padding: 15px 30px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #00c6a9;
+  border-color: #00c6a9;
+}
+
+.contact-info a {
+  color: white;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+#address{
+    color: #fff;
+}

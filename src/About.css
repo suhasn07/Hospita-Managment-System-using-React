@@ -1,0 +1,131 @@
+.about-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #046e7a;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #22d391;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Container */
+.about-container {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.7;
+  padding: 40px 20px;
+}
+
+/* Intro Section */
+.about-intro {
+  max-width: 1050px;
+  margin: 0 auto 50px;
+  text-align: justify;
+}
+
+.about-intro p {
+  margin-bottom: 20px;
+}
+
+.about-quote {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #0d3f6b;
+  margin-top: 20px;
+}
+
+/* Vision, Mission, Values (Single Box) */
+.about-vmv-single {
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.about-box-single {
+  background: #0d4a6f;
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.about-box-single h3 {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.about-box-single hr {
+  border: none;
+  border-top: 1px solid white;
+  margin: 20px 0;
+  color: white;
+}
+
+.about-box-single{
+    background-color: #046e7a;
+}
+
+.about-box-single p{
+    color: whitesmoke;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/* Progress Bars */
+.about-progress {
+  background: transparent;
+    border: 1px solid #046e7a;
+  color: #046e7a;
+  padding: 40px;
+
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-progress h3 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.progress-item {
+  margin-bottom: 20px;
+    align-items: center;
+}
+
+.progress-item span {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  
+}
+
+/* Shortened progress bar */
+.progress-bar {
+  width: 70%;   /* Reduced width */
+  background: white;
+  border: 1px solid #046e7a;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+  
+}
+
+.progress-bar .fill {
+  background: #22d391;
+  height: 100%;
+  border-radius: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-vmv {
+    flex-direction: column;
+  }
+
+  .progress-bar {
+    width: 100%;  /* Full width on small screens */
+  }
+}

@@ -1,0 +1,52 @@
+.services {
+  padding: 40px 20px;
+  text-align: center;
+  background: transparent; /* teal gradient */
+}
+
+.services-heading {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #0993a2; /* white text for better contrast */
+  font-weight: bold;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.service-card {
+  background: transparent; /* box background white */
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #333; /* dark text for white background */
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.service-image {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.service-title {
+  font-size: 1.2rem;
+  color:#0993a2; /* teal text to match theme */
+  font-weight: 600;
+}
+
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #0993a2;
+}
